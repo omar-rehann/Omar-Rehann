@@ -84,7 +84,11 @@ const PROJECTS = {
         category: 'Bootstrap',
         image: 'footcap.png',
         url: 'https://omar-rehann.github.io/Foot-Cap/',
-        description: 'A sports products / football brand website featuring product highlights and modern Bootstrap-based responsive design.',
+        description: 'A sports and football products website built as my first Bootstrap project. Through this project, I learned the fundamentals of Bootstrap, including its component-based approach, how to integrate and use Bootstrap components, and how to customize them to fit a website design. I also gained practical experience in implementing responsive layouts using Bootstrap'
+        s grid system,
+        rows,
+        and columns to ensure a seamless experience across different screen sizes.
+        ',
         tech: ['HTML5', 'CSS3', 'Bootstrap'],
     },
     'bootstrap-industrial-platform': {
