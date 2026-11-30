@@ -100,24 +100,25 @@ const PROJECTS = {
         category: 'Bootstrap',
         image: 'carservies.png',
         url: 'https://omar-rehann.github.io/Car-Services/',
-        description: 'A car repair and services website showcasing maintenance packages, contact forms, and service highlights using Bootstrap.',
-        tech: ['HTML5', 'CSS3', 'Bootstrap'],
+        description: 'A responsive car repair and automotive services website built with Bootstrap, featuring maintenance packages, service highlights, contact forms, and a modern user interface. The project demonstrates the use of Bootstrap components, grid system, flexbox utilities, and responsive design across various screen sizes.',
+        tech: ['HTML5', 'CSS3', 'Bootstrap']
+
     },
     'bootstrap-educational-landing-page': {
         title: 'Educational Landing Page',
         category: 'Bootstrap',
         image: 'eduction.jpg',
         url: 'https://omar-rehann.github.io/Eduction/',
-        description: 'An educational landing page designed to promote courses or learning platforms with clear sections and Bootstrap responsiveness.',
-        tech: ['HTML5', 'CSS3', 'Bootstrap'],
+        description: 'A responsive educational landing page built with Bootstrap, designed to promote online courses and learning platforms. The project features a structured layout, engaging call-to-action sections, course highlights, and mobile-friendly design, demonstrating the use of Bootstrap components, grid system, and responsive utilities.',
+        tech: ['HTML5', 'CSS3', 'Bootstrap']
     },
     'bootstrap-landing-page-elisa': {
         title: 'Landing Page – Elisa',
         category: 'Bootstrap',
         image: 'elisa.png',
         url: 'https://omar-rehann.github.io/Elisa/',
-        description: 'A multipurpose Bootstrap landing page template with hero, features, and call-to-action sections for product or service promotion.',
-        tech: ['HTML5', 'CSS3', 'Bootstrap'],
+        description: 'A modern and responsive Bootstrap landing page designed for product and service promotion. The project features a compelling hero section, feature highlights, call-to-action areas, and a clean user experience, showcasing Bootstrap components, grid layouts, flexbox utilities, and responsive design across multiple screen sizes.',
+        tech: ['HTML5', 'CSS3', 'Bootstrap']
     },
     'bootstrap-fitness-website': {
         title: 'Fitness Website',
