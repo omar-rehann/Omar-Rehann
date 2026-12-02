@@ -101,7 +101,7 @@ const PROJECTS = {
         image: 'carservies.png',
         url: 'https://omar-rehann.github.io/Car-Services/',
         description: 'A responsive car repair and automotive services website built with Bootstrap, featuring maintenance packages, service highlights, contact forms, and a modern user interface. The project demonstrates the use of Bootstrap components, grid system, flexbox utilities, and responsive design across various screen sizes.',
-        tech: ['HTML5', 'CSS3', 'Bootstrap']
+        tech: ['HTML5', 'CSS3', 'Bootstrap 5', 'Flexbox', 'CSS Grid'],
 
     },
     'bootstrap-educational-landing-page': {
