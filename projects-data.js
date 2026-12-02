@@ -118,7 +118,7 @@ const PROJECTS = {
         image: 'elisa.png',
         url: 'https://omar-rehann.github.io/Elisa/',
         description: 'A modern and responsive Bootstrap landing page designed for product and service promotion. The project features a compelling hero section, feature highlights, call-to-action areas, and a clean user experience, showcasing Bootstrap components, grid layouts, flexbox utilities, and responsive design across multiple screen sizes.',
-        tech: ['HTML5', 'CSS3', 'Bootstrap']
+        tech: ['HTML5', 'CSS3', 'Bootstrap 5', 'Flexbox', 'CSS Grid'],
     },
     'bootstrap-fitness-website': {
         title: 'Fitness Website',
