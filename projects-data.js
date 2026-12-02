@@ -141,8 +141,8 @@ const PROJECTS = {
         category: 'Bootstrap',
         image: 'photo.jpg',
         url: 'https://omar-rehann.github.io/Lugx/',
-        description: 'A gaming / digital products store landing page featuring featured items and categories using Bootstrap components.',
-        tech: ['HTML5', 'CSS3', 'Bootstrap'],
+        description: 'A gaming and digital products store landing page built with Bootstrap 5. Features a responsive navbar, hero slider, product categories grid, featured items cards, and a newsletter section. Demonstrates mastery of Flexbox, CSS Grid, and Bootstrap utility classes for a fully responsive layout across all screen sizes.',
+        tech: ['HTML5', 'CSS3', 'Bootstrap 5', 'Flexbox', 'CSS Grid'],
     },
     'bootstrap-flex-start': {
         title: 'Flex Start',
