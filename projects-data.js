@@ -134,7 +134,7 @@ const PROJECTS = {
         image: 'unika.jpg',
         url: 'https://omar-rehann.github.io/Unika/',
         description: 'A modern and responsive landing page built with HTML, CSS, and Bootstrap, focusing on structured layouts, reusable components, Flexbox, Grid System, typography, color consistency, and interactive UI elements to create a clean and engaging user experience across different screen sizes.',
-        tech: ['HTML5', 'CSS3', 'Bootstrap'],
+        tech: ['HTML5', 'CSS3', 'Bootstrap 5', 'Flexbox', 'CSS Grid'],
     },
     'bootstrap-lugx-website': {
         title: 'Lugx Website',
