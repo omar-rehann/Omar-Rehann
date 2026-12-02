@@ -126,7 +126,7 @@ const PROJECTS = {
         image: 'gym.png',
         url: 'https://omar-rehann.github.io/Gym/',
         description: 'A responsive Gym & Fitness website built with HTML, CSS, and Bootstrap, applying Flexbox, CSS Grid, and Bootstrap Grid System concepts to create flexible layouts that adapt to different screen sizes. The project also focuses on consistent color schemes, button styling, reusable components, and modern UI design.',
-        tech: ['HTML5', 'CSS3', 'Bootstrap'],
+        tech: ['HTML5', 'CSS3', 'Bootstrap 5', 'Flexbox', 'CSS Grid'],
     },
     'bootstrap-landing-page-unika': {
         title: 'Landing Page – Unika',
