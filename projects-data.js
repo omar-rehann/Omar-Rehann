@@ -93,7 +93,7 @@ const PROJECTS = {
         image: 'insustral.jpg',
         url: 'https://omar-rehann.github.io/Industal/',
         description: 'An industrial company platform website built with Bootstrap, showcasing company services, projects, and corporate information. Through this project, I strengthened my understanding of Bootstrap components, learned how to structure professional business-focused layouts, and improved my ability to create responsive and user-friendly interfaces using Bootstrap  s grid system and utility classes ',
-        tech: ['HTML5', 'CSS3', 'Bootstrap'],
+        tech: ['HTML5', 'CSS3', 'Bootstrap 5', 'Flexbox', 'CSS Grid'],
     },
     'bootstrap-car-services': {
         title: 'Car Services',
