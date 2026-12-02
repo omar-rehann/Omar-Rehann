@@ -110,7 +110,7 @@ const PROJECTS = {
         image: 'eduction.jpg',
         url: 'https://omar-rehann.github.io/Eduction/',
         description: 'A responsive educational landing page built with Bootstrap, designed to promote online courses and learning platforms. The project features a structured layout, engaging call-to-action sections, course highlights, and mobile-friendly design, demonstrating the use of Bootstrap components, grid system, and responsive utilities.',
-        tech: ['HTML5', 'CSS3', 'Bootstrap']
+        tech: ['HTML5', 'CSS3', 'Bootstrap 5', 'Flexbox', 'CSS Grid'],
     },
     'bootstrap-landing-page-elisa': {
         title: 'Landing Page – Elisa',
