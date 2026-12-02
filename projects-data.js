@@ -77,7 +77,7 @@ const PROJECTS = {
         image: 'ress.png',
         url: 'https://omar-rehann.github.io/Resturant/',
         description: 'A fully responsive restaurant & café website built with Bootstrap. Features a modern menu section, about page, and contact form. Demonstrates practical use of Bootstrap components, grid system (rows & columns), and responsive design principles for consistent layout across all devices.',
-        tech: ['HTML5', 'CSS3', 'Bootstrap'],
+        tech: ['HTML5', 'CSS3', 'Bootstrap 5', 'Flexbox', 'CSS Grid'],
     },
     'bootstrap-sports-website': {
         title: 'Sports Website',
