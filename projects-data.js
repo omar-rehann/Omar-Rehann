@@ -149,8 +149,8 @@ const PROJECTS = {
         category: 'Bootstrap',
         image: 'start.png',
         url: 'https://omar-rehann.github.io/Flex-Start/',
-        description: 'A flexible startup company template with services, team, and portfolio sections built fully with Bootstrap.',
-        tech: ['HTML5', 'CSS3', 'Bootstrap'],
+        description: 'A responsive startup company template built with Bootstrap 5, featuring a flexbox navbar, grid-based services and portfolio sections, team cards, and a working contact button — fully responsive across mobile, tablet, and desktop.',
+        tech: ['HTML5', 'CSS3', 'Bootstrap 5', 'Flexbox', 'Grid System', 'Responsive Design'],
     },
     'bootstrap-online-study': {
         title: 'Online Study',
