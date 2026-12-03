@@ -157,8 +157,8 @@ const PROJECTS = {
         category: 'Bootstrap',
         image: 'study.jpg',
         url: 'https://omar-rehann.github.io/Online-study/',
-        description: 'An online learning platform landing page that introduces courses and study features using a Bootstrap responsive layout.',
-        tech: ['HTML5', 'CSS3', 'Bootstrap'],
+        description: 'An online learning platform landing page built with Bootstrap 5, featuring a flexbox navigation bar, a grid-based course showcase, study feature cards, and a contact button — fully responsive on mobile, tablet, and desktop.',
+        tech: ['HTML5', 'CSS3', 'Bootstrap 5', 'Flexbox', 'Grid System', 'Responsive Design'],
     },
     'games-hangman': {
         title: 'Hangman',
