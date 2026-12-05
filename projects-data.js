@@ -173,7 +173,7 @@ const PROJECTS = {
         category: 'Games',
         image: 'gusess.jpeg',
         url: 'https://omar-rehann.github.io/Gusses-Word/',
-        description: 'An interactive word-guessing game that challenges the player to find the correct word from given hints or letters.',
+        description: 'An interactive word-guessing game that challenges players to find the correct word from given hints and letters. Built as my first JavaScript project, it demonstrates core concepts like DOM manipulation, event handling, and dynamic content updates based on user interactions.',
         tech: ['HTML5', 'CSS3', 'JavaScript'],
     },
     'games-memory-game': {
