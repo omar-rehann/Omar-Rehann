@@ -142,6 +142,25 @@ A full-stack examination platform with dedicated dashboards for administrators, 
 - Role-based access and dedicated user dashboards.
 
 **Technologies:** Next.js, React.js, TypeScript, Php , Mysql , JWt, Jquery.
+### Doctor Appointment Management System
+
+A healthcare booking platform connecting patients with doctors and administrators.
+
+- Browse medical specialties and doctor profiles.
+- Book, cancel, and manage appointments.
+- Authentication and responsive user interfaces.
+- Admin management of doctors, services, articles, specialties, and appointments.
+
+**Technologies:** Next.js, React.js, Strapi CMS, Clerk, Tailwind CSS, shadcn/ui.
+
+<p>
+  <a href="https://doctor-appointment-system-p1zy.vercel.app/">
+    <img src="https://img.shields.io/badge/Live_Demo-Visit_Project-0891B2?style=for-the-badge&logo=vercel&logoColor=white" alt="Doctor Appointment Demo" />
+  </a>
+  <a href="https://github.com/omar-rehann/Doctor-Appointment-System">
+    <img src="https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Doctor Appointment Source Code" />
+  </a>
+</p>
 
 ### Car Marketplace
 
@@ -177,25 +196,7 @@ A full-stack vehicle marketplace with dynamic listings and administrative manage
   </a>
 </p>
 
-### Doctor Appointment Management System
 
-A healthcare booking platform connecting patients with doctors and administrators.
-
-- Browse medical specialties and doctor profiles.
-- Book, cancel, and manage appointments.
-- Authentication and responsive user interfaces.
-- Admin management of doctors, services, articles, specialties, and appointments.
-
-**Technologies:** Next.js, React.js, Strapi CMS, Clerk, Tailwind CSS, shadcn/ui.
-
-<p>
-  <a href="https://doctor-appointment-system-p1zy.vercel.app/">
-    <img src="https://img.shields.io/badge/Live_Demo-Visit_Project-0891B2?style=for-the-badge&logo=vercel&logoColor=white" alt="Doctor Appointment Demo" />
-  </a>
-  <a href="https://github.com/omar-rehann/Doctor-Appointment-System">
-    <img src="https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Doctor Appointment Source Code" />
-  </a>
-</p>
 
 ### Restaurant Ordering & Management Platform
 
