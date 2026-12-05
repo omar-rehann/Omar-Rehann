@@ -177,7 +177,7 @@ A full-stack vehicle marketplace with dynamic listings and administrative manage
 **Technologies:** MongoDB, Express.js, Next.js, Node.js, JWT, bcrypt, Tailwind CSS, Recharts.
 
 <p>
-  <a href="https://car-marketplace-delta-smoky.vercel.app/">
+  <a href="https://pos-sysytem-z4ka.vercel.app/">
     <img src="https://img.shields.io/badge/Live_Demo-Visit_Project-0891B2?style=for-the-badge&logo=vercel&logoColor=white" alt="Car Marketplace Demo" />
   </a>
 </p>
