@@ -181,7 +181,7 @@ const PROJECTS = {
         category: 'Games',
         image: 'memory.jpeg',
         url: 'https://omar-rehann.github.io/Memory-Game/',
-        description: 'A memory matching card game that tests concentration by flipping cards and finding matching pairs.',
+        description: 'A memory matching card game that tests concentration by flipping cards and finding matching pairs. Built with vanilla JavaScript, it showcases DOM manipulation, event handling, and dynamic game state management based on player interactions.',
         tech: ['HTML5', 'CSS3', 'JavaScript'],
     },
     'games-to-do-list': {
