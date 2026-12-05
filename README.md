@@ -162,16 +162,20 @@ A healthcare booking platform connecting patients with doctors and administrator
   </a>
 </p>
 
-### Car Marketplace
+### POS System (Multi-Vendor Retail Platform)
 
 A full-stack vehicle marketplace with dynamic listings and administrative management.
 
-- Search and filtering across vehicle listings.
-- Detailed vehicle pages and category-based browsing.
-- Admin dashboard for managing listings.
+-  Built a multi-vendor POS platform that replaces scattered shop-by-shop selling in a mall with one system for browsing, ordering, and tracking purchases, including simulated Visa and InstaPay payments.
+
+-  Gave each shop control over its own products and revenue, and gave the mall owner invoices and live analytics charts across all stores.
+
+- Implemented role-based authorization so each user only accesses what their role allows.
+
 - Authentication and cloud image management.
 
-**Technologies:** Next.js, React.js, TypeScript, PostgreSQL, Drizzle ORM, Clerk, Cloudinary, Tailwind CSS, shadcn/ui.
+**Technologies:** MongoDB, Express.js, Next.js, Node.js, JWT, bcrypt, Tailwind CSS, Recharts.
+
 <p>
   <a href="https://car-marketplace-delta-smoky.vercel.app/">
     <img src="https://img.shields.io/badge/Live_Demo-Visit_Project-0891B2?style=for-the-badge&logo=vercel&logoColor=white" alt="Car Marketplace Demo" />
