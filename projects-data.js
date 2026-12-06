@@ -205,7 +205,7 @@ const PROJECTS = {
         category: 'Games',
         image: 'tic.jpeg',
         url: 'https://omar-rehann.github.io/Tic-Tac-Toe/',
-        description: 'The classic Tic Tac Toe game for two players with win detection and restart functionality built in JavaScript.',
+        description: 'The classic Tic Tac Toe game for two players with win detection and restart functionality, built with vanilla JavaScript.',
         tech: ['HTML5', 'CSS3', 'JavaScript'],
     },
     'mini-drink-water': {
