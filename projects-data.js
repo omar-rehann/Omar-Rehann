@@ -197,7 +197,7 @@ const PROJECTS = {
         category: 'Games',
         image: 'speed.jpeg',
         url: 'https://omar-rehann.github.io/Typing-Speed/',
-        description: 'A typing speed test tool that measures words per minute and accuracy while the user types a given text.',
+        description: 'A typing speed test tool that measures words per minute and accuracy while the user types a given text, with real-time feedback powered by JavaScript.',
         tech: ['HTML5', 'CSS3', 'JavaScript'],
     },
     'games-tic-tac-toe': {
