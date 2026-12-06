@@ -237,7 +237,7 @@ const PROJECTS = {
         category: 'Mini Projects',
         image: 'stopwatch.jpeg',
         url: 'https://omar-rehann.github.io/Stop-Watch/',
-        description: 'A digital stopwatch with start, stop, and reset controls for measuring elapsed time accurately.',
+        description: 'A digital stopwatch with start, stop, pause, and reset controls for measuring elapsed time accurately, built with vanilla JavaScript.',
         tech: ['HTML5', 'CSS3', 'JavaScript'],
     },
     'mini-notepad': {
