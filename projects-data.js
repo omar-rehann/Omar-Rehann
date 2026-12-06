@@ -184,12 +184,12 @@ const PROJECTS = {
         description: 'A memory matching card game that tests concentration by flipping cards and finding matching pairs. Built with vanilla JavaScript, it showcases DOM manipulation, event handling, and dynamic game state management based on player interactions.',
         tech: ['HTML5', 'CSS3', 'JavaScript'],
     },
-    'games-to-do-list': {
+    'to-do-list': {
         title: 'To-Do List',
-        category: 'Games',
+        category: 'Apps',
         image: 'todlo.jpeg',
         url: 'https://omar-rehann.github.io/Todolist/',
-        description: 'A simple to-do list app to add, complete, and remove daily tasks with interactive JavaScript behavior.',
+        description: 'A simple to-do list app to add, complete, and remove daily tasks, with interactive JavaScript behavior and dynamic DOM updates.',
         tech: ['HTML5', 'CSS3', 'JavaScript'],
     },
     'games-typing-speed': {
