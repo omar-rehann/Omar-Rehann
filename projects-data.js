@@ -245,7 +245,7 @@ const PROJECTS = {
         category: 'Mini Projects',
         image: 'notebad.jpeg',
         url: 'https://omar-rehann.github.io/Note-Bad/',
-        description: 'A lightweight notepad application to create and save short notes in the browser with a clean interface.',
+        description: 'A lightweight notepad application that lets users create, edit, and delete short notes directly in the browser. Features a clean and responsive interface with instant note updates, making it easy to jot down quick thoughts on any device, all built with vanilla JavaScript.',
         tech: ['HTML5', 'CSS3', 'JavaScript'],
     },
     'mini-calculator': {
