@@ -277,7 +277,7 @@ const PROJECTS = {
         category: 'Mini Projects',
         image: 'adidas.png',
         url: 'https://omar-rehann.github.io/Adidas/',
-        description: 'An Adidas-style product landing mini project highlighting sneakers with color/theme interaction and modern UI.',
+        description: 'An Adidas-style product landing page mini project that showcases sneakers with interactive color and theme switching, featuring a modern, responsive UI with smooth transitions and a clean visual layout, built with vanilla JavaScript.',
         tech: ['HTML5', 'CSS3', 'JavaScript'],
     },
     'mini-iphone': {
