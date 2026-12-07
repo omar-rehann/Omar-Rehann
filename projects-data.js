@@ -253,7 +253,7 @@ const PROJECTS = {
         category: 'Mini Projects',
         image: 'calc.jpeg',
         url: 'https://omar-rehann.github.io/Calculator/',
-        description: 'A basic calculator that performs addition, subtraction, multiplication, and division with a simple keypad UI.',
+        description: 'A fully functional calculator that performs addition, subtraction, multiplication, and division through an interactive keypad UI. Features real-time display updates, clear and delete controls, and support for chained calculations, all built with vanilla JavaScript and a responsive layout.',
         tech: ['HTML5', 'CSS3', 'JavaScript'],
     },
     'mini-generate-password': {
