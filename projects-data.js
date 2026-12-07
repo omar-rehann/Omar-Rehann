@@ -269,7 +269,7 @@ const PROJECTS = {
         category: 'Mini Projects',
         image: 'startbacks.png',
         url: 'https://omar-rehann.github.io/StarBacks/',
-        description: 'A Starbucks-inspired product showcase mini project with interactive product selection and visual theme switching.',
+        description: 'A Starbucks-inspired product showcase mini project that displays featured drinks with interactive product selection and a visual theme that switches based on the chosen product, built with vanilla JavaScript and smooth CSS transitions.',
         tech: ['HTML5', 'CSS3', 'JavaScript'],
     },
     'mini-adidas': {
