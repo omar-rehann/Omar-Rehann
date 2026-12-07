@@ -259,9 +259,9 @@ const PROJECTS = {
     'mini-generate-password': {
         title: 'Generate Password',
         category: 'Mini Projects',
-        image: 'speed.jpeg',
+        image: 'generate-password.jpeg',
         url: 'https://omar-rehann.github.io/Generate-Password/',
-        description: 'A password generator that creates strong random passwords based on selected length and character options.',
+        description: 'A password generator that creates strong, random passwords based on a selected length and customizable character options, including uppercase letters, lowercase letters, numbers, and symbols. Features a copy-to-clipboard button and instant password regeneration for a smooth user experience, all built with vanilla JavaScript.',
         tech: ['HTML5', 'CSS3', 'JavaScript'],
     },
     'mini-starbucks': {
