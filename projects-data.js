@@ -293,7 +293,7 @@ const PROJECTS = {
         category: 'Mini Projects',
         image: 'temo.jpeg',
         url: 'https://omar-rehann.github.io/Convert-Temperture/',
-        description: 'A simple tool to convert temperatures between Celsius, Fahrenheit, and Kelvin with instant results.',
+        description: 'A simple, responsive tool to convert temperatures between Celsius, Fahrenheit, and Kelvin with instant real-time results as the user types, built with vanilla JavaScript and a clean, easy-to-use interface.',
         tech: ['HTML5', 'CSS3', 'JavaScript'],
     },
     'mini-calendar': {
