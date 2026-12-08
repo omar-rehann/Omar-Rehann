@@ -285,7 +285,7 @@ const PROJECTS = {
         category: 'Mini Projects',
         image: 'iphone.png',
         url: 'https://omar-rehann.github.io/Iphone/',
-        description: 'An interactive iPhone product page that lets users explore different phone colors and visual states.',
+        description: 'An interactive iPhone product page that lets users explore different phone colors and visual states, with smooth color-switching transitions and a clean, modern product showcase UI built with vanilla JavaScript.',
         tech: ['HTML5', 'CSS3', 'JavaScript'],
     },
     'mini-temperature-converter': {
