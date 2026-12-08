@@ -301,7 +301,7 @@ const PROJECTS = {
         category: 'Mini Projects',
         image: 'clender.jpeg',
         url: 'https://omar-rehann.github.io/Clender/',
-        description: 'A mini calendar widget that displays the current month and allows basic date navigation.',
+        description: 'A mini calendar widget that displays the current month and allows basic date navigation, with a clean, responsive layout and accurate date handling built with vanilla JavaScript.',
         tech: ['HTML5', 'CSS3', 'JavaScript'],
     },
     'mini-digital-clock': {
