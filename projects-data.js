@@ -309,7 +309,7 @@ const PROJECTS = {
         category: 'Mini Projects',
         image: 'digital.jpeg',
         url: 'https://omar-rehann.github.io/Digital-Clock/',
-        description: 'A live digital clock that shows the current time and updates every second in a clean display.',
+        description: 'A live digital clock that displays the current time and updates every second in a clean, readable interface, with accurate real-time updates powered by vanilla JavaScript.',
         tech: ['HTML5', 'CSS3', 'JavaScript'],
     },
     'mini-api-countries': {
