@@ -325,7 +325,7 @@ const PROJECTS = {
         category: 'Mini Projects',
         image: 'quiz.png',
         url: 'https://omar-rehann.github.io/Quiz-App/',
-        description: 'An interactive quiz application with multiple questions, score tracking, and final result display.',
+        description: 'An interactive quiz application featuring multiple-choice questions with score tracking, instant answer feedback, and a final results screen. Includes a timer, progress indicator, and the ability to restart the quiz, all built with vanilla JavaScript and dynamic DOM updates.',
         tech: ['HTML5', 'CSS3', 'JavaScript'],
     },
     'js-dynamic-collection': {
