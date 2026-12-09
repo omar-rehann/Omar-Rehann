@@ -317,7 +317,7 @@ const PROJECTS = {
         category: 'Mini Projects',
         image: 'coun.jpeg',
         url: 'https://omar-rehann.github.io/Api-countery/',
-        description: 'A countries explorer that fetches data from a public API to display country information and details.',
+        description: 'A countries explorer that fetches data from a public REST API to display country information, including flags, population, region, and detailed country profiles, with search and filtering powered by vanilla JavaScript and async/await.',
         tech: ['HTML5', 'CSS3', 'JavaScript', 'REST API'],
     },
     'mini-quiz-app': {
