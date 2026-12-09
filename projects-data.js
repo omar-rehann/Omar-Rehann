@@ -333,7 +333,7 @@ const PROJECTS = {
         category: 'JavaScript',
         image: 'shoes.png',
         url: 'https://omar-rehann.github.io/Dynamic-Collection/',
-        description: 'A dynamic product collection page where items are rendered and filtered using JavaScript for a more interactive shop feel.',
+        description: 'A dynamic product collection page where items are rendered and filtered using vanilla JavaScript, featuring category-based filtering, search functionality, and a responsive product grid that updates instantly for a more interactive shop experience.',
         tech: ['HTML5', 'CSS3', 'JavaScript'],
     },
     'js-digital-marketing': {
