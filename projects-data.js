@@ -373,7 +373,7 @@ const PROJECTS = {
         category: 'JavaScript',
         image: 'api.jpeg',
         url: 'https://omar-rehann.github.io/Github-Clone/',
-        description: 'A GitHub profile explorer that uses the GitHub API to search users and display their repositories and info.',
+        description: 'A GitHub profile explorer that uses the GitHub REST API to search for users and display their profile info, repositories, followers, and other stats, featuring async data fetching, error handling for invalid users, and a clean, responsive interface built with vanilla JavaScript.',
         tech: ['HTML5', 'CSS3', 'JavaScript', 'GitHub API'],
     },
     'js-weather-app': {
