@@ -349,7 +349,7 @@ const PROJECTS = {
         category: 'JavaScript',
         image: 'shopy.png',
         url: 'https://omar-rehann.github.io/ShopyKart/',
-        description: 'A front-end e-commerce demo store with product listing and cart-like interactions powered by JavaScript.',
+        description: 'A front-end e-commerce demo store featuring product listings, category filtering, a shopping cart with add/remove interactions, and real-time cart updates, all powered by vanilla JavaScript with a clean, responsive shop UI.',
         tech: ['HTML5', 'CSS3', 'JavaScript'],
     },
     'js-grocery-mart': {
