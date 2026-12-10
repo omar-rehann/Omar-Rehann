@@ -365,7 +365,7 @@ const PROJECTS = {
         category: 'JavaScript',
         image: 'crud.png',
         url: 'https://omar-rehann.github.io/Crud-Applction/',
-        description: 'A complete CRUD system to Create, Read, Update, and Delete records with form validation and local data handling.',
+        description: 'A complete CRUD system to Create, Read, Update, and Delete records, featuring form validation, real-time search and filtering, and persistent data storage using LocalStorage so records remain saved between sessions, all built with vanilla JavaScript and dynamic DOM updates.',
         tech: ['HTML5', 'CSS3', 'JavaScript', 'LocalStorage'],
     },
     'js-github-api': {
