@@ -357,7 +357,7 @@ const PROJECTS = {
         category: 'JavaScript',
         image: 'markey.png',
         url: 'https://omar-rehann.github.io/Grocery-Mart/',
-        description: 'A grocery store front-end project that displays products and allows basic cart interactions with pure JavaScript.',
+        description: 'A grocery store front-end project that displays a product catalog with category filtering and a shopping cart featuring add, remove, and quantity controls, with real-time cart updates powered by pure JavaScript and a clean, responsive layout.',
         tech: ['HTML5', 'CSS3', 'JavaScript'],
     },
     'js-crud-application': {
