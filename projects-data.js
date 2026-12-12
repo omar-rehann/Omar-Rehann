@@ -379,9 +379,9 @@ const PROJECTS = {
     'js-weather-app': {
         title: 'Weather App',
         category: 'JavaScript',
-        image: 'warther.jpeg',
+        image: 'weather.jpeg',
         url: 'https://omar-rehann.github.io/Weather-App/',
-        description: 'A weather application that fetches live weather data by city name and displays temperature and conditions.',
+        description: 'A weather application that fetches live weather data by city name using a public Weather API, displaying current temperature, weather conditions, humidity, and wind speed, with async data fetching, error handling for invalid cities, and a clean, responsive interface built with vanilla JavaScript.',
         tech: ['HTML5', 'CSS3', 'JavaScript', 'Weather API'],
     },
     'js-gemini-ai': {
