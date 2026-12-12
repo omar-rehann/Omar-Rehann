@@ -397,7 +397,7 @@ const PROJECTS = {
         category: 'JavaScript',
         image: 'cava.png',
         url: 'https://omar-rehann.github.io/Cava-Ecommerce/',
-        description: 'A front-end e-commerce website for browsing products, viewing details, and managing a shopping cart with JavaScript.',
+        description: 'A front-end e-commerce website for browsing products, viewing product details, and managing a shopping cart with add, remove, and quantity controls. Features category filtering, real-time cart updates, and a clean, responsive shopping UI built with vanilla JavaScript.',
         tech: ['HTML5', 'CSS3', 'JavaScript'],
     },
     'js-electronic-mart': {
