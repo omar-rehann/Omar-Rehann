@@ -387,9 +387,9 @@ const PROJECTS = {
     'js-gemini-ai': {
         title: 'Gemini AI',
         category: 'JavaScript',
-        image: 'gemni.png',
-        url: 'https://omar-rehann.github.io/Gemni-Ai/',
-        description: 'An AI chat interface integrated with Google Gemini to send prompts and receive generated responses in real time.',
+        image: 'gemini.png',
+        url: 'https://omar-rehann.github.io/Gemini-AI/',
+        description: 'An AI chat interface integrated with the Google Gemini API to send prompts and receive generated responses in real time, featuring a clean chat UI, message history, loading states, and error handling, all built with vanilla JavaScript and async API calls.',
         tech: ['HTML5', 'CSS3', 'JavaScript', 'Gemini API'],
     },
     'js-cava-e-commerce': {
