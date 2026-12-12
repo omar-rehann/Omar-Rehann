@@ -405,7 +405,7 @@ const PROJECTS = {
         category: 'JavaScript',
         image: 'elec.png',
         url: 'https://omar-rehann.github.io/Electonic-Mart/',
-        description: 'An electronics store front-end with product categories, listings, and interactive shopping features.',
+        description: 'An electronics store front-end featuring product categories, detailed product listings, and interactive shopping features such as add-to-cart and quantity controls, with category filtering and a clean, responsive layout built with vanilla JavaScript.',
         tech: ['HTML5', 'CSS3', 'JavaScript'],
     },
     'js-v1-e-commerce': {
