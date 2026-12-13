@@ -443,9 +443,9 @@ const PROJECTS = {
     'react-ecom-hub': {
         title: 'Ecom-Hub',
         category: 'React.js',
-        image: 'vq.png',
+        image: 'ecomhub.png',
         url: 'https://omar-rehann.github.io/Ecom-Hub/',
-        description: 'An e-commerce hub built with React that organizes products and provides a smooth shopping experience.',
+        description: 'A React-based e-commerce hub that organizes products into categories and provides a smooth shopping experience, featuring product listings, detailed product pages, cart state management, and a clean, responsive UI built with reusable React components.',
         tech: ['React.js', 'JavaScript', 'CSS3'],
     },
     'react-youtube-clone': {
