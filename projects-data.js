@@ -437,7 +437,7 @@ const PROJECTS = {
         category: 'React.js',
         image: 'cavareact.png',
         url: 'https://omar-rehann.github.io/Ecommerce-Website/',
-        description: 'A React-based e-commerce front-end with product listing, details, and cart state management.',
+        description: 'A React-based e-commerce front-end featuring product listings, detailed product pages, and cart state management with add, remove, and quantity controls. Built with a component-based architecture, reusable UI components, and a clean, responsive shopping experience.',
         tech: ['React.js', 'JavaScript', 'CSS3'],
     },
     'react-ecom-hub': {
