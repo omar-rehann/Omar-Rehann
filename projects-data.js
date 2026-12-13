@@ -427,9 +427,9 @@ const PROJECTS = {
     'react-personal-portfolio': {
         title: 'Personal Portfolio',
         category: 'React.js',
-        image: 'porfiloo.png',
+        image: 'portfolio.png',
         url: 'https://omar-rehann.github.io/Portfilo-react/',
-        description: 'A personal portfolio rebuilt with React to showcase projects and skills using component-based architecture.',
+        description: 'A personal portfolio website built with React.js to showcase projects, skills, and experience using a component-based architecture. Features smooth navigation between sections, reusable UI components, and a clean, responsive design that adapts to all screen sizes.',
         tech: ['React.js', 'JavaScript', 'CSS3', 'HTML5'],
     },
     'react-cava-e-commerce': {
