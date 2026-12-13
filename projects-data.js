@@ -421,7 +421,7 @@ const PROJECTS = {
         category: 'JavaScript',
         image: 'inote.png',
         url: 'https://omar-rehann.github.io/INote-Company/',
-        description: 'A company website for INote that presents services and company information with interactive JavaScript elements.',
+        description: 'A modern company website for INote that presents the company profile, services, and key information across multiple interactive sections, featuring smooth scrolling, animated transitions, and a clean, responsive layout built with vanilla JavaScript.',
         tech: ['HTML5', 'CSS3', 'JavaScript'],
     },
     'react-personal-portfolio': {
