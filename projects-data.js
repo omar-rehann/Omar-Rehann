@@ -477,7 +477,7 @@ const PROJECTS = {
         category: 'React.js',
         image: 'inote.png',
         url: 'https://omar-rehann.github.io/INotee-Company/',
-        description: 'The INote company website rebuilt in React for better structure, reusability, and smoother navigation.',
+        description: 'The INote company website rebuilt in React for better structure, reusability, and smoother navigation. Features a component-based architecture with reusable UI sections, smooth scrolling between pages, and a clean, responsive layout that adapts to all screen sizes.',
         tech: ['React.js', 'JavaScript', 'CSS3'],
     },
     'react-medical-website': {
