@@ -491,9 +491,9 @@ const PROJECTS = {
     'react-barq-company': {
         title: 'Barq Company',
         category: 'React.js',
-        image: 'barqcompnay.png',
-        url: 'https://omar-rehann.github.io/Barqq-Company/',
-        description: 'A corporate company website for Barq built with React, focusing on services presentation and modern branding.',
+        image: 'barqcompany.png',
+        url: 'https://omar-rehann.github.io/Barq-Company/',
+        description: 'A corporate company website for Barq built with React, focusing on services presentation and modern branding. Features a component-based architecture with reusable UI sections, smooth navigation between pages, and a clean, responsive layout that reflects the brand identity.',
         tech: ['React.js', 'JavaScript', 'CSS3'],
     },
     'react-medora-center': {
