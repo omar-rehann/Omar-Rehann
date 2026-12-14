@@ -469,7 +469,7 @@ const PROJECTS = {
         category: 'React.js',
         image: 'middconnect.png',
         url: 'https://omar-rehann.github.io/MidConnect/',
-        description: 'A social/connect style React application focused on connecting users with a modern component-driven UI.',
+        description: 'A social networking-style React application focused on connecting users through a modern, component-driven UI. Features user profiles, a feed of posts, and interactive connection actions, built with reusable React components and a clean, responsive layout.',
         tech: ['React.js', 'JavaScript', 'CSS3'],
     },
     'react-inote-company': {
