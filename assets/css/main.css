@@ -1585,7 +1585,9 @@ section,
     overflow: hidden;
     border-radius: 12px;
     box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    width: 100%;
     height: 100%;
+    padding: 15px;
 }
 
 .portfolio .portfolio-wrap img {
@@ -1593,6 +1595,7 @@ section,
     width: 100%;
     height: 100%;
     object-fit: cover;
+    display: block;
 }
 
 .portfolio .portfolio-wrap .portfolio-info {
