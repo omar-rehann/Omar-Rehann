@@ -509,7 +509,7 @@ const PROJECTS = {
         category: 'Full Stack',
         image: 'appointment.png',
         url: 'https://doctor-appointments-blond.vercel.app/',
-        description: 'A full-stack doctor appointment booking system that allows patients to schedule visits and manage bookings online.',
+        description: 'A full-stack doctor appointment booking system that allows patients to browse specialists, schedule visits, and manage their bookings online. Features secure authentication with Clerk, role-based access for patients and admins, and an admin dashboard for managing doctors, services, and appointments. Built with Next.js, Strapi CMS, and a responsive UI using shadcn/ui and Tailwind CSS.',
         tech: ['React.js', 'Next.js', 'Strapi', 'shadcn/ui', 'Tailwind CSS', 'Hyper UI', 'Clerk', 'SweetAlert'],
     },
     'fullstack-taxi-booking': {
