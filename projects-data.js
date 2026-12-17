@@ -551,7 +551,7 @@ const PROJECTS = {
         category: 'MERN Stack',
         image: 'food.png',
         url: 'https://food-resturant-pagf.vercel.app/',
-        description: 'A restaurant food ordering system with menu management, cart, and order flow using the full MERN stack.',
+        description: 'A full-stack restaurant food ordering system where customers can browse the menu, add items to a cart, and place orders. Features menu management, order tracking, secure authentication with JWT, and image storage via Supabase. Built with the MERN stack (MongoDB, Express.js, React.js, Node.js) and a responsive UI using shadcn/ui and Tailwind CSS.',
         tech: ['MongoDB', 'Express.js', 'React.js', 'Node.js', 'Next.js', 'Mongoose', 'JWT', 'Supabase Storage', 'shadcn/ui', 'Tailwind CSS'],
     },
     'mern-doctor-appointment-system': {
