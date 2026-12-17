@@ -526,7 +526,7 @@ const PROJECTS = {
         image: 'homeservices.png',
         url: 'https://github.com/omar-rehann/Home-Services.git',
         linkLabel: 'Git Repo',
-        description: 'A home services marketplace connecting customers with service providers for cleaning, maintenance, and more.',
+        description: 'A home services marketplace connecting customers with service providers for cleaning, maintenance, and more. Features secure authentication with Clerk, role-based access for customers and providers, and an admin dashboard for managing services, bookings, and users. Built with Next.js, Strapi CMS, and a responsive UI using shadcn/ui and Tailwind CSS.',
         tech: ['React.js', 'Next.js', 'Strapi', 'Railway', 'shadcn/ui', 'Tailwind CSS', 'Hyper UI', 'Clerk'],
     },
     'fullstack-grocery-store': {
