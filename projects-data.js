@@ -532,10 +532,10 @@ const PROJECTS = {
     'fullstack-grocery-store': {
         title: 'Grocery Store',
         category: 'Full Stack',
-        image: 'Macbook-Air-localhost (38).png',
+        image: 'grocery-store.png',
         url: 'https://github.com/omar-rehann/Grocery-Store.git',
         linkLabel: 'Git Repo',
-        description: 'A full-stack grocery store application for browsing products, managing cart, and handling orders. Requires Strapi backend running.',
+        description: 'A full-stack grocery store application for browsing products, managing a shopping cart, and handling orders. Features secure authentication with Clerk, PostgreSQL (Neon) for database management, and a Strapi backend for product and order data. Built with Next.js, React.js, and a responsive UI using shadcn/ui and Tailwind CSS.',
         tech: ['React.js', 'Next.js', 'Neon', 'PostgreSQL', 'shadcn/ui', 'Tailwind CSS', 'Hyper UI', 'Clerk', 'Strapi'],
     },
     'fullstack-car-marketplace': {
