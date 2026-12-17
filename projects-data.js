@@ -543,7 +543,7 @@ const PROJECTS = {
         category: 'Full Stack / MERN',
         image: 'carmarketplace.png',
         url: 'https://car-marketplace-delta-smoky.vercel.app/',
-        description: 'A full-stack car marketplace where users can list, browse, and search cars with authentication and modern UI.',
+        description: 'A full-stack car marketplace where users can list, browse, and search cars with secure authentication and a modern UI. Features advanced search and filtering, detailed car listings, an admin dashboard for managing inventory, and Cloudinary integration for car images. Built with Next.js, React.js, PostgreSQL (Neon), and a responsive UI using shadcn/ui and Tailwind CSS.',
         tech: ['React.js', 'Next.js', 'Neon', 'PostgreSQL', 'shadcn/ui', 'Tailwind CSS', 'Hyper UI', 'Clerk'],
     },
     'mern-food-restaurant-ordering': {
