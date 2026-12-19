@@ -590,7 +590,7 @@ const PROJECTS = {
         title: 'Online Examination System',
         category: 'Graduation Project',
         image: 'online.png',
-        description: 'Graduation project: an online examination system that allows creating exams, taking tests, and managing results for students and instructors.',
+        description: 'Graduation project: a full-stack online examination system that allows instructors to create and manage exams, students to take tests online, and both to track results. Features exam management, student handling, and result tracking, built with HTML5, CSS3, JavaScript, PHP, and MySQL.',
         tech: ['HTML5', 'CSS3', 'JavaScript', 'PHP', 'MySQL'],
     },
 };
