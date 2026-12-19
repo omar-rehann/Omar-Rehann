@@ -583,7 +583,7 @@ const PROJECTS = {
         category: 'Freelance Project',
         image: 'tcf.png',
         url: 'https://technology-security-system.vercel.app/',
-        description: 'A freelance project for a technology security company featuring services presentation, modern UI, and authenticated areas.',
+        description: 'A freelance project for a technology security company, featuring a modern, responsive website that presents the company profile, services, and key information. Includes secure authenticated areas with Clerk, a Strapi CMS backend for managing content, and a clean UI built with Next.js, shadcn/ui, and Tailwind CSS.',
         tech: ['React.js', 'Next.js', 'Railway', 'Strapi', 'shadcn/ui', 'Tailwind CSS', 'Hyper UI', 'Clerk'],
     },
     'graduation-online-examination-system': {
