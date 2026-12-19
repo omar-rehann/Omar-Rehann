@@ -575,7 +575,7 @@ const PROJECTS = {
         category: 'MERN Stack',
         image: 'pos.png',
         url: 'https://pos-sysytem-z4ka-git-main-omar-rehanns-projects.vercel.app/',
-        description: 'A Point of Sale (POS) system for managing products, sales, and transactions with a complete MERN backend and modern UI.',
+        description: 'A full-stack Point of Sale (POS) system for managing products, sales, and transactions with a complete MERN backend and modern UI. Features multi-vendor support, role-based access control (shop owner vs. mall owner), simulated Visa and InstaPay payments, and live analytics dashboards with revenue charts. Built with MongoDB, Express.js, React.js, and Node.js.',
         tech: ['MongoDB', 'Express.js', 'React.js', 'Node.js', 'Next.js', 'Mongoose', 'JWT', 'ImageKit', 'shadcn/ui', 'Tailwind CSS', 'Hyper UI'],
     },
     'freelancer-technology-security-system': {
