@@ -213,6 +213,12 @@ A full-stack vehicle marketplace with dynamic listings and administrative manage
 - Implemented product filtering, cart functionality, Clerk authentication, and RTL support.
 - Gathered requirements and delivered the first project phase.
 
+<p>
+  <a href="https://technology-security-system.vercel.app/">
+    <img src="https://img.shields.io/badge/Live_Demo-Visit_Project-0891B2?style=for-the-badge&logo=vercel&logoColor=white" alt="Zero Tech Live Demo" />
+  </a>
+</p>
+
 ### Front-End Instructor — Techno Square
 **April 2026 – July 2026**
 
