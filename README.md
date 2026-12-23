@@ -289,6 +289,7 @@ Practicing programming challenges to improve algorithmic thinking, JavaScript fu
 
 - Arabic: Native
 - English: B1
+- Germany: A2
 
 ---
 
