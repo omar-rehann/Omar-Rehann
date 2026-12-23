@@ -198,7 +198,7 @@ A full-stack vehicle marketplace with dynamic listings and administrative manage
 
 <p>
   <a href="https://pos-sysytem-z4ka.vercel.app/">
-    <img src="https://img.shields.io/badge/Live_Demo-Visit_Project-0891B2?style=for-the-badge&logo=vercel&logoColor=white" alt="Pos System" />
+    <img src="https://img.shields.io/badge/Live_Demo-0891B2?style=for-the-badge&logo=vercel&logoColor=white" alt="Pos System" />
   </a>
 </p>
 
