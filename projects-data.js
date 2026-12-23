@@ -2,7 +2,7 @@ const PROJECTS = {
     'html-logo-design': {
         title: 'Logo Design',
         category: 'HTML / CSS',
-        image: 'Logo.jpg',
+        images: ['Logo.jpg', 'Logo.jpg'],
         url: 'https://omar-rehann.github.io/John-Doe/',
         description: 'My first front-end project built with HTML5 and CSS3. Designed to practice real-world page architecture—including a structured navbar, sidebar, well-defined content sections, progress bars, a contact section, and a footer—while applying CSS pseudo-elements (before and after) for clean visual styling.',
         tech: ['HTML5', 'CSS3'],
@@ -589,7 +589,7 @@ const PROJECTS = {
     'freelancer-technology-security-system': {
         title: 'Technology Security System',
         category: 'Freelance Project',
-        image: 'tcf.png',
+        images: ['t1.png', 't2.png', 't3.png', 't4.png', 't5.png', 't6.png', 't7.png', 't8.png', 't9.png', 't10.png', 't11.png', 't12.png'],
         url: 'https://technology-security-system.vercel.app/',
         description: 'A freelance project for a technology security company, featuring a modern, responsive website that presents the company profile, services, and key information. Includes secure authenticated areas with Clerk, a Strapi CMS backend for managing content, and a clean UI built with Next.js, shadcn/ui, and Tailwind CSS.',
         tech: ['React.js', 'Next.js', 'Railway', 'Strapi', 'shadcn/ui', 'Tailwind CSS', 'Hyper UI', 'Clerk'],
