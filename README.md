@@ -155,10 +155,10 @@ A full stack grocery platform with separate experiences for customers and admini
 
 <p>
   <a href="https://grocery-system-tfwt.vercel.app/">
-    <img src="https://img.shields.io/badge/Live_Demo-Visit_Project-0891B2?style=for-the-badge&logo=vercel&logoColor=white" alt="Grocery Store Demo" />
+    <img src="https://img.shields.io/badge/Live_Demo-0891B2?style=for-the-badge&logo=vercel&logoColor=white" alt="Grocery Store Demo" />
   </a>
   <a href="https://github.com/omar-rehann/Grocery-System">
-    <img src="https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Grocery Store Source Code" />
+    <img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Grocery Store Source Code" />
   </a>
 </p>
 
@@ -175,10 +175,10 @@ A healthcare booking platform connecting patients with doctors and administrator
 
 <p>
   <a href="https://doctor-appointment-system-p1zy.vercel.app/">
-    <img src="https://img.shields.io/badge/Live_Demo-Visit_Project-0891B2?style=for-the-badge&logo=vercel&logoColor=white" alt="Doctor Appointment Demo" />
+    <img src="https://img.shields.io/badge/Live_Demo-0891B2?style=for-the-badge&logo=vercel&logoColor=white" alt="Doctor Appointment Demo" />
   </a>
   <a href="https://github.com/omar-rehann/Doctor-Appointment-System">
-    <img src="https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Doctor Appointment Source Code" />
+    <img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Doctor Appointment Source Code" />
   </a>
 </p>
 
