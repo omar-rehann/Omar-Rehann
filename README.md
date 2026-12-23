@@ -30,7 +30,7 @@ I'm Omar Rehan, a Computer Science and information technology graduate from Facu
 
 I build responsive, scalable web solutions, combining intuitive user interfaces with backend APIs, database integration, authentication, and deployment.
 
-- Developed full-stack projects including an Online Exam Management Platform, POS System (Multi-Vendor Retail Platform) ,Doctor Appointment System, Restaurant Ordering Platform, and Car Marketplace,Grocery Store App, and OneShop E-Commerce System..
+- Developed full-stack projects including an Online Exam Management Platform, POS System (Multi-Vendor Retail Platform) ,Doctor Appointment System, Restaurant Ordering Platform, and Car Marketplace,Grocery Store App, and OneShop E-Commerce System.
 - Experienced in React.js, Next.js, Node.js, Express.js, and MongoDB.
 - Exploring PostgreSQL and modern database technologies for building scalable applications.
 - Previously taught React.js and Next.js to 100+ students.
@@ -142,6 +142,26 @@ A full-stack examination platform with dedicated dashboards for administrators, 
 - Role-based access and dedicated user dashboards.
 
 **Technologies:** Next.js, React.js, TypeScript, Php , Mysql , JWt, Jquery.
+### Grocery Store Management System
+
+A full stack grocery platform with separate experiences for customers and administrators.
+
+- Browse categories, products, services, and branch details.
+- Place orders with a selected branch and payment method, and view dated invoices.
+- Register, log in, and subscribe to receive offers and discounts.
+- Admin management of categories, products, services, branches, users, subscribers, and invoices.
+
+**Technologies:** Next.js, React.js, Node.js, Express.js, PostgreSQL, Neon, Prisma ORM, JWT, React Query, Tailwind CSS, shadcn/ui, ImageKit.
+
+<p>
+  <a href="https://grocery-system-tfwt.vercel.app/">
+    <img src="https://img.shields.io/badge/Live_Demo-Visit_Project-0891B2?style=for-the-badge&logo=vercel&logoColor=white" alt="Grocery Store Demo" />
+  </a>
+  <a href="https://github.com/omar-rehann/Grocery-System">
+    <img src="https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Grocery Store Source Code" />
+  </a>
+</p>
+
 ### Doctor Appointment Management System
 
 A healthcare booking platform connecting patients with doctors and administrators.
@@ -178,43 +198,7 @@ A full-stack vehicle marketplace with dynamic listings and administrative manage
 
 <p>
   <a href="https://pos-sysytem-z4ka.vercel.app/">
-    <img src="https://img.shields.io/badge/Live_Demo-Visit_Project-0891B2?style=for-the-badge&logo=vercel&logoColor=white" alt="Car Marketplace Demo" />
-  </a>
-</p>
-
-### One Stop EShop
-
-A full-stack vehicle marketplace with dynamic listings and administrative management.
-
-- Manage products, categories, and services efficiently.
-- Organize stores and assign managers to oversee operations.
-- Admin dashboard for managing and monitoring system data.
-- Authentication and cloud image management.
-
-**Technologies:** Next.js, React.js, TypeScript, PostgreSQL, Drizzle ORM, Clerk, Cloudinary, Tailwind CSS, shadcn/ui.
-
-
-<p>
-  <a href="https://one-stop-eshop.vercel.app/">
-    <img src="https://img.shields.io/badge/Live_Demo-Visit_Project-0891B2?style=for-the-badge&logo=vercel&logoColor=white" alt="Car Marketplace Demo" />
-  </a>
-</p>
-
-
-
-### Restaurant Ordering & Management Platform
-
-A restaurant platform with customer-facing ordering and administrative management interfaces.
-
-- Browse food categories and menu items.
-- Manage shopping carts and place orders.
-- Admin dashboard for managing categories, menu items, and restaurant data.
-- Responsive interfaces and backend API integration.
-
-**Technologies:** React.js, Node.js, Express.js, MongoDB, REST APIs, Supabase Storage.
-<p>
-  <a href="https://food-resturant-pagf.vercel.app/">
-    <img src="https://img.shields.io/badge/Live_Demo-Visit_Project-0891B2?style=for-the-badge&logo=vercel&logoColor=white" alt="Car Marketplace Demo" />
+    <img src="https://img.shields.io/badge/Live_Demo-Visit_Project-0891B2?style=for-the-badge&logo=vercel&logoColor=white" alt="Pos System" />
   </a>
 </p>
 
