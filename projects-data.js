@@ -504,7 +504,7 @@ const PROJECTS = {
         description: 'A medical center website created with React to showcase departments, services, and patient-focused content. Features a component-based architecture with reusable UI sections, smooth navigation between pages, and a clean, responsive layout that presents medical information clearly and professionally.',
         tech: ['React.js', 'JavaScript', 'CSS3'],
     },
-    'fullstack-booking-appointments': {
+    'Next.jsApps-booking-appointments': {
         title: 'Booking Appointments',
         category: 'Full Stack',
         image: 'appointment.png',
@@ -512,7 +512,7 @@ const PROJECTS = {
         description: 'A full-stack doctor appointment booking system that allows patients to browse specialists, schedule visits, and manage their bookings online. Features secure authentication with Clerk, role-based access for patients and admins, and an admin dashboard for managing doctors, services, and appointments. Built with Next.js, Strapi CMS, and a responsive UI using shadcn/ui and Tailwind CSS.',
         tech: ['React.js', 'Next.js', 'Strapi', 'shadcn/ui', 'Tailwind CSS', 'Hyper UI', 'Clerk', 'SweetAlert'],
     },
-    'fullstack-taxi-booking': {
+    'Next.jsApps-taxi-booking': {
         title: 'Taxi Booking',
         category: 'Full Stack',
         image: 'taxi.png',
@@ -520,7 +520,7 @@ const PROJECTS = {
         description: 'A taxi booking platform where users can request rides, select pickup and drop-off locations, and manage their trips with real-time map support. Features secure authentication with Clerk, location search powered by OpenStreetMap (Nominatim), and a responsive booking flow built with Next.js, TypeScript, and Strapi CMS.',
         tech: ['React.js', 'Next.js', 'TypeScript', 'Strapi', 'shadcn/ui', 'Tailwind CSS', 'Hyper UI', 'Clerk', 'Sonner', 'Nominatim (OpenStreetMap)'],
     },
-    'fullstack-home-services': {
+    'Next.jsApps-home-services': {
         title: 'Home Services',
         category: 'Full Stack',
         image: 'homeservices.png',
@@ -529,7 +529,7 @@ const PROJECTS = {
         description: 'A home services marketplace connecting customers with service providers for cleaning, maintenance, and more. Features secure authentication with Clerk, role-based access for customers and providers, and an admin dashboard for managing services, bookings, and users. Built with Next.js, Strapi CMS, and a responsive UI using shadcn/ui and Tailwind CSS.',
         tech: ['React.js', 'Next.js', 'Strapi', 'Railway', 'shadcn/ui', 'Tailwind CSS', 'Hyper UI', 'Clerk'],
     },
-    'fullstack-grocery-store': {
+    'Next.jsApps-grocery-store': {
         title: 'Grocery Store',
         category: 'Full Stack',
         image: 'grocery-store.png',
@@ -538,7 +538,7 @@ const PROJECTS = {
         description: 'A full-stack grocery store application for browsing products, managing a shopping cart, and handling orders. Features secure authentication with Clerk, PostgreSQL (Neon) for database management, and a Strapi backend for product and order data. Built with Next.js, React.js, and a responsive UI using shadcn/ui and Tailwind CSS.',
         tech: ['React.js', 'Next.js', 'Neon', 'PostgreSQL', 'shadcn/ui', 'Tailwind CSS', 'Hyper UI', 'Clerk', 'Strapi'],
     },
-    'fullstack-car-marketplace': {
+    'Next.jsApps-car-marketplace': {
         title: 'Car Marketplace',
         category: 'Full Stack / MERN',
         image: 'carmarketplace.png',
