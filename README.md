@@ -215,7 +215,7 @@ A full-stack vehicle marketplace with dynamic listings and administrative manage
 
 <p>
   <a href="https://technology-security-system.vercel.app/">
-    <img src="https://img.shields.io/badge/Live_Demo-Visit_Project-0891B2?style=for-the-badge&logo=vercel&logoColor=white" alt="Zero Tech Live Demo" />
+    <img src="https://img.shields.io/badge/Live_Demo-0891B2?style=for-the-badge&logo=vercel&logoColor=white" alt="Zero Tech Live Demo" />
   </a>
 </p>
 
