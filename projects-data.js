@@ -578,6 +578,14 @@ const PROJECTS = {
         description: 'A full-stack Point of Sale (POS) system for managing products, sales, and transactions with a complete MERN backend and modern UI. Features multi-vendor support, role-based access control (shop owner vs. mall owner), simulated Visa and InstaPay payments, and live analytics dashboards with revenue charts. Built with MongoDB, Express.js, React.js, and Node.js.',
         tech: ['MongoDB', 'Express.js', 'React.js', 'Node.js', 'Next.js', 'Mongoose', 'JWT', 'ImageKit', 'shadcn/ui', 'Tailwind CSS', 'Hyper UI'],
     },
+    'fullstack-pos-system': {
+        title: 'Grocery System',
+        category: 'Full Stack',
+        image: 'pos.png',
+        url: 'https://grocery-system-tfwt.vercel.app/',
+        description: 'A full stack grocery app with separate admin and user sides. Users can register and log in, browse categories, products, services and branches, choose a branch and payment method, place orders, view dated invoices and subscribe for offers. Admins get a dashboard to manage categories, products, services and branches (with phone numbers, map directions and working hours), and to view users, subscribers and all purchase invoices with prices, discounts and payment types.',
+        tech: ['React.js', 'Next.js', 'Node.js', 'Express.js', 'PostgreSQL', 'Neon', 'Prisma ORM', 'JWT', 'React Query', 'Tailwind CSS', 'React Bootstrap', 'ImageKit', 'React PDF'],
+    },
     'freelancer-technology-security-system': {
         title: 'Technology Security System',
         category: 'Freelance Project',
