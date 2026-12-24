@@ -550,6 +550,7 @@ const PROJECTS = {
         title: 'Food Restaurant Ordering',
         category: 'MERN Stack',
         image: 'food.png',
+        images: ['f1.png', 'f2.png', 'f3.png', 'f4.png', 'f5.png', 'f6.png', 'f7.png', 'f8.png', 'f9.png', 'f10.png', 'f11.png', 'f12.png', 'f13.png', 'f14.png', 'f15.png'],
         url: 'https://food-resturant-pagf.vercel.app/',
         description: 'A full-stack restaurant food ordering system where customers can browse the menu, add items to a cart, and place orders. Features menu management, order tracking, secure authentication with JWT, and image storage via Supabase. Built with the MERN stack (MongoDB, Express.js, React.js, Node.js) and a responsive UI using shadcn/ui and Tailwind CSS.',
         tech: ['MongoDB', 'Express.js', 'React.js', 'Node.js', 'Next.js', 'Mongoose', 'JWT', 'Supabase Storage', 'shadcn/ui', 'Tailwind CSS'],
@@ -557,6 +558,7 @@ const PROJECTS = {
     'mern-doctor-appointment-system': {
         title: 'Doctor Appointment System',
         category: 'MERN Stack',
+        image: 'doctor.png',
         images: ['d1.png', 'd2.png', 'd3.png', 'd4.png', 'd5.png', 'd6.png', 'd7.png', 'd8.png', 'd9.png', 'd10.png', 'd11.png'],
         url: 'https://doctor-appointment-system-p1zy.vercel.app/',
         description: 'A complete doctor appointment management system for patients and admins with booking, authentication, and dashboards.',
@@ -573,6 +575,7 @@ const PROJECTS = {
     'mern-pos-system': {
         title: 'POS System',
         category: 'MERN Stack',
+        image: 'pos.png',
         images: ['b1.png', 'b2.png', 'b3.png', 'b4.png', 'b5.png', 'b6.png', 'b7.png', 'b8.png', 'b9.png', 'b10.png', 'b11.png', 'b12.png', 'b13.png', 'b14.png', 'b15.png', 'b16.png', 'b17.png', 'b18.png', 'b19.png', 'b20.png', 'b21.png'],
         url: 'https://pos-sysytem-z4ka-git-main-omar-rehanns-projects.vercel.app/',
         description: 'A full-stack Point of Sale (POS) system for managing products, sales, and transactions with a complete MERN backend and modern UI. Features multi-vendor support, role-based access control (shop owner vs. mall owner), simulated Visa and InstaPay payments, and live analytics dashboards with revenue charts. Built with MongoDB, Express.js, React.js, and Node.js.',
