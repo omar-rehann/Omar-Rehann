@@ -304,21 +304,23 @@ Practicing programming challenges to improve algorithmic thinking, JavaScript fu
 
 ## Connect With Me
 
-<p align="left">
+<p align="center">
   <a href="https://github.com/omar-rehann">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="https://www.linkedin.com/in/omar-rehann">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://omar-rehann.github.io/Omar-Rehann/">
+  <a href="https://omarr-rehaannn.vercel.app">
     <img src="https://img.shields.io/badge/Portfolio-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://drive.google.com/file/d/1g8As1isNem2vJnOpBwtdLkcSKKqPf9Tc/view?usp=drive_link">
+    <img src="https://img.shields.io/badge/My_CV-34A853?style=for-the-badge&logo=googledrive&logoColor=white" alt="CV" />
   </a>
   <a href="mailto:omarrehan724@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0369A1,100:06B6D4&height=100&section=footer" width="100%" />
 </p>
