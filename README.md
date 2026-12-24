@@ -14,8 +14,11 @@
   <a href="https://www.linkedin.com/in/omar-rehann">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://omar-rehann.github.io/Omar-Rehann/">
+  <a href="https://omarr-rehaannn.vercel.app">
     <img src="https://img.shields.io/badge/Portfolio-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://drive.google.com/file/d/1g8As1isNem2vJnOpBwtdLkcSKKqPf9Tc/view?usp=drive_link">
+    <img src="https://img.shields.io/badge/My_CV-34A853?style=for-the-badge&logo=googledrive&logoColor=white" alt="CV" />
   </a>
   <a href="mailto:omarrehan724@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
