@@ -557,7 +557,7 @@ const PROJECTS = {
     'mern-doctor-appointment-system': {
         title: 'Doctor Appointment System',
         category: 'MERN Stack',
-        image: 'doctor.png',
+        images: ['d1.png', 'd2.png', 'd3.png', 'd4.png', 'd5.png', 'd6.png', 'd7.png', 'd8.png', 'd9.png', 'd10.png', 'd11.png'],
         url: 'https://doctor-appointment-system-p1zy.vercel.app/',
         description: 'A complete doctor appointment management system for patients and admins with booking, authentication, and dashboards.',
         tech: ['MongoDB', 'Express.js', 'React.js', 'Node.js', 'Next.js', 'Mongoose', 'JWT', 'ImageKit', 'shadcn/ui', 'Tailwind CSS', 'Hyper UI', 'React Bootstrap'],
