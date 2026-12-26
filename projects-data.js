@@ -533,7 +533,8 @@ const PROJECTS = {
     'NextApps-grocery-store': {
         title: 'Grocery Store',
         category: 'Full Stack',
-        image: 'grocery-store.png',
+        image: 'pos.png',
+        images: ['g1.png', 'g2.png', 'g3.png', 'g4.png', 'g5.png', 'g6.png', 'g7.png', 'g8.png', 'g9.png', 'g10.png', 'g11.png'],
         url: 'https://github.com/omar-rehann/Grocery-Store.git',
         linkLabel: 'Git Repo',
         description: 'A full-stack grocery store application for browsing products, managing a shopping cart, and handling orders. Features secure authentication with Clerk, PostgreSQL (Neon) for database management, and a Strapi backend for product and order data. Built with Next.js, React.js, and a responsive UI using shadcn/ui and Tailwind CSS.',
