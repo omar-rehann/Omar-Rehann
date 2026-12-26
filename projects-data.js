@@ -507,7 +507,8 @@ const PROJECTS = {
     'NextApps-booking-appointments': {
         title: 'Booking Appointments',
         category: 'Full Stack',
-        image: 'appointment.png',
+        image: 'doctor.png',
+        images: ['d1.png', 'd2.png', 'd3.png', 'd4.png', 'd5.png', 'd6.png', 'd7.png', 'd8.png', 'd9.png', 'd10.png', 'd11.png'],
         url: 'https://doctor-appointments-blond.vercel.app/',
         description: 'A full-stack doctor appointment booking system that allows patients to browse specialists, schedule visits, and manage their bookings online. Features secure authentication with Clerk, role-based access for patients and admins, and an admin dashboard for managing doctors, services, and appointments. Built with Next.js, Strapi CMS, and a responsive UI using shadcn/ui and Tailwind CSS.',
         tech: ['React.js', 'Next.js', 'Strapi', 'shadcn/ui', 'Tailwind CSS', 'Hyper UI', 'Clerk', 'SweetAlert'],
