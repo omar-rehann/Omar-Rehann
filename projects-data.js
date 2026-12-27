@@ -604,6 +604,7 @@ const PROJECTS = {
     'fullstack-grocery-system': {
         title: 'Grocery System',
         category: 'Full Stack',
+        url: 'https://grocery-system-tfwt.vercel.app/',
         image: 'pos.png',
         images: ['g1.png', 'g2.png', 'g3.png', 'g4.png', 'g5.png', 'g6.png', 'g7.png', 'g8.png', 'g9.png', 'g10.png', 'g11.png'],
         description: 'A full stack grocery app with separate admin and user sides. Users can register and log in, browse categories, products, services and branches, choose a branch and payment method, place orders, view dated invoices and subscribe for offers. Admins get a dashboard to manage categories, products, services and branches (with phone numbers, map directions and working hours), and to view users, subscribers and all purchase invoices with prices, discounts and payment types.',
