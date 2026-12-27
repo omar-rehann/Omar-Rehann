@@ -436,6 +436,7 @@ const PROJECTS = {
         title: 'Cava E-commerce',
         category: 'React.js',
         image: 'cavareact.png',
+        images: ['v1.png', 'v2.png', 'v3.png', 'v4.png', 'v5.png', 'v6.png', 'v7.png', 'v8.png', 'v9.png', 'v10.png', 'v11.png', 'v12.png', 'v13.png', 'v14.png', 'v15.png', 'v16.png', 'v17.png', 'v18.png', 'v19.png'],
         url: 'https://omar-rehann.github.io/Ecommerce-Website/',
         description: 'A React-based e-commerce front-end featuring product listings, detailed product pages, and cart state management with add, remove, and quantity controls. Built with a component-based architecture, reusable UI components, and a clean, responsive shopping experience.',
         tech: ['React.js', 'JavaScript', 'CSS3'],
