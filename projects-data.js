@@ -543,6 +543,8 @@ const PROJECTS = {
         title: 'Home Services',
         category: 'Full Stack',
         image: 'homeservices.png',
+        images: ['h1.png', 'h2.png', 'h3.png', 'h4.png', 'h5.png', 'h6.png', 'h7.png', 'h8.png', 'h9.png'],
+
         url: 'https://github.com/omar-rehann/Home-Services.git',
         linkLabel: 'Git Repo',
         description: 'A home services marketplace connecting customers with service providers for cleaning, maintenance, and more. Features secure authentication with Clerk, role-based access for customers and providers, and an admin dashboard for managing services, bookings, and users. Built with Next.js, Strapi CMS, and a responsive UI using shadcn/ui and Tailwind CSS.',
