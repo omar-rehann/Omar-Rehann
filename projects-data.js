@@ -535,6 +535,8 @@ const PROJECTS = {
         title: 'Taxi Booking',
         category: 'Full Stack',
         image: 'taxi.png',
+        images: ['tt1.png', 'tt2.png', 'tt3.png', 'tt4.png'],
+
         url: 'https://taxi-booking-a5j6.vercel.app/',
         description: 'A taxi booking platform where users can request rides, select pickup and drop-off locations, and manage their trips with real-time map support. Features secure authentication with Clerk, location search powered by OpenStreetMap (Nominatim), and a responsive booking flow built with Next.js, TypeScript, and Strapi CMS.',
         tech: ['React.js', 'Next.js', 'TypeScript', 'Strapi', 'shadcn/ui', 'Tailwind CSS', 'Hyper UI', 'Clerk', 'Sonner', 'Nominatim (OpenStreetMap)'],
