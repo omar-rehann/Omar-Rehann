@@ -593,6 +593,8 @@ const PROJECTS = {
         title: 'One Stop EShop',
         category: 'MERN Stack',
         image: 'o1.png',
+        images: ['shh1.png', 'shh2.png', 'shh3.png', 'shh4.png', 'shh5.png', 'shh6.png', 'shh7.png'],
+
         url: 'https://one-stop-eshop.vercel.app/',
         description: 'A full MERN e-commerce platform for browsing products, managing cart, and completing purchases with admin capabilities.',
         tech: ['MongoDB', 'Express.js', 'React.js', 'Node.js', 'Next.js', 'Mongoose', 'JWT', 'ImageKit', 'shadcn/ui', 'Tailwind CSS', 'Hyper UI'],
