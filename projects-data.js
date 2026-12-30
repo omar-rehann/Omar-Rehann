@@ -518,6 +518,7 @@ const PROJECTS = {
         title: 'Medora Center',
         category: 'React.js',
         image: 'medoracenter.png',
+        images: ['md1.png', 'md2.png', 'md3.png', 'md4.png', 'md5.png', 'md6.png', 'md7.png', 'md8.png'],
         url: 'https://omar-rehann.github.io/Medora-Center/',
         description: 'A medical center website created with React to showcase departments, services, and patient-focused content. Features a component-based architecture with reusable UI sections, smooth navigation between pages, and a clean, responsive layout that presents medical information clearly and professionally.',
         tech: ['React.js', 'JavaScript', 'CSS3'],
