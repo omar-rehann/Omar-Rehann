@@ -516,7 +516,7 @@ const PROJECTS = {
         ],
         url: 'https://omar-rehann.github.io/Medical-Website/',
         description: 'A medical clinic website built with React to present services, doctors, and contact information professionally. Features a component-based architecture with reusable UI sections, smooth navigation between pages, and a clean, responsive layout built with React.js.',
-        tech: ['React.js', 'JavaScript', 'CSS3'],
+        tech: ['React.js', "React Bootstrap", 'JavaScript', 'CSS3'],
     },
     'react-barq-company': {
         title: 'Barq Company',
