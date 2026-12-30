@@ -502,6 +502,18 @@ const PROJECTS = {
         title: 'Medical Website',
         category: 'React.js',
         image: 'medical.png',
+        images: [
+            'mdc1.webp',
+            'mdc2.webp',
+            'mdc3.webp',
+            'mdc4.webp',
+            'mdc5.webp',
+            'mdc6.webp',
+            'mdc7.webp',
+            'mdc8.webp',
+            'mdc9.webp',
+            'mdc10.webp'
+        ],
         url: 'https://omar-rehann.github.io/Medical-Website/',
         description: 'A medical clinic website built with React to present services, doctors, and contact information professionally. Features a component-based architecture with reusable UI sections, smooth navigation between pages, and a clean, responsive layout built with React.js.',
         tech: ['React.js', 'JavaScript', 'CSS3'],
