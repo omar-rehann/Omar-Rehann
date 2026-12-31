@@ -461,6 +461,11 @@ const PROJECTS = {
         title: 'Admin Dashboard',
         category: 'React.js',
         image: 'dashboard.webp',
+        images: [
+            'ad1.webp',
+            'ad2.webp', 'ad3.webp', 'ad4.webp', 'ad5.webp', 'ad6.webp', 'ad7.webp', 'ad8.webp', 'ad9.webp', 'ad10.webp', 'ad11.webp', 'ad12.webp', 'ad13.webp', 'ad14.webp', 'ad15.webp', 'ad16.webp', 'ad17.webp',
+
+        ],
         url: 'https://omar-rehann.github.io/Admin-DashBoard/',
         description: 'A React admin dashboard featuring a collapsible sidebar navigation, interactive data visualization with charts, and management panels for users, orders, and analytics. Built with reusable React components, responsive layout, and a clean UI that adapts to all screen sizes.',
         tech: ['React.js', 'JavaScript', 'CSS3'],
