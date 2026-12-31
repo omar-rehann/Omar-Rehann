@@ -453,6 +453,11 @@ const PROJECTS = {
         title: 'YouTube Clone',
         category: 'React.js',
         image: 'youtube.png',
+        images: [
+            'ec1.webp',
+            'ec2.webp', 'ec3.webp', 'ec4.webp', 'ec5.webp', 'ec6.webp', 'ec7.webp', 'ec8.webp', 'ec9.webp', 'ec10.webp', 'ec11.webp', 'ec12.webp', 'ec13.webp', 'ec14.webp', 'ec15.webp',
+
+        ],
         url: 'https://omar-rehann.github.io/Youtube-Clone/',
         description: 'A YouTube-inspired video browsing interface built with React, focusing on layout, search, and video cards.',
         tech: ['React.js', 'JavaScript', 'CSS3', 'YouTube API'],
