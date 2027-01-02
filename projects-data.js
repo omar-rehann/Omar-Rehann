@@ -396,6 +396,8 @@ const PROJECTS = {
         title: 'Cava E-commerce',
         category: 'JavaScript',
         image: 'cava.png',
+        images: ['v1.png', 'v2.png', 'v3.png', 'v4.png', 'v5.png', 'v6.png', 'v7.png', 'v8.png', 'v9.png', 'v10.png', 'v11.png', 'v12.png', 'v13.png', 'v14.png', 'v15.png', 'v16.png', 'v17.png', 'v18.png', 'v19.png'],
+
         url: 'https://omar-rehann.github.io/Cava-Ecommerce/',
         description: 'A front-end e-commerce website for browsing products, viewing product details, and managing a shopping cart with add, remove, and quantity controls. Features category filtering, real-time cart updates, and a clean, responsive shopping UI built with vanilla JavaScript.',
         tech: ['HTML5', 'CSS3', 'JavaScript'],
